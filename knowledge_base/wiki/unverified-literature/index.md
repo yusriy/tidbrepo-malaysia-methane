@@ -39,3 +39,4 @@
   - [[findings/november-2026-owner-screening|exclude]] — Food Security in SAARC and Climate Change
   - [[findings/november-2026-owner-screening|exclude]] — Performance of Nickel Foam (NF) Cathode in Microbial Electro-synthesis System for Generating Methane and Acetate Production from CO2
   - [[findings/november-2026-owner-screening|exclude]] — Thermodynamic Analysis for Carbon Nanotube Growth Mechanism in Combustion-Based Environment
+- [[unverified-literature/20261130T195101Z|20261130T195101Z]] — 9 pending; 0 completed paper reviews

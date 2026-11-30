@@ -1,0 +1,261 @@
+{
+  "run_id": "20261130T195101Z",
+  "verification_status": "unverified",
+  "manifest": {
+    "candidates_retained": 9,
+    "config_sha256": "5d559c065d5946c9ee73074b2a93d2c55433984a20a0a8d5bcd173844441b079",
+    "created_at": "2026-11-30T19:51:01+00:00",
+    "database_write_performed": false,
+    "known_dois_at_run": 113,
+    "previously_seen_candidates_included": false,
+    "queries": [
+      "Malaysia methane emission factor",
+      "Malaysia methane flux measurement",
+      "Malaysia CH4 rice emission",
+      "Malaysia methane peatland",
+      "Malaysia methane oil gas fugitive",
+      "Malaysia methane POME wastewater",
+      "Sarawak Sabah methane flux"
+    ],
+    "run_id": "20261130T195101Z",
+    "screened_out_by_scope": 18,
+    "screening_policy_version": "owner-2026-11-01-v1",
+    "seen_openalex_ids_at_run": 87,
+    "seen_titles_at_run": 91,
+    "works_deduplicated": 960
+  },
+  "input_sha256": {
+    "manifest.json": "46c5f98e972f5f7e7f7e15a9f382400c38dbf30673c44f54f40ef24f8bdc7de1",
+    "candidates.jsonl": "34e6ae008262ebebfd032d6025be6ea82a00c8a2422e0840cf72b7fedc5938bf",
+    "proposals.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "candidates": [
+    {
+      "candidate_id": "candidate_eba23f4b392ccfbb",
+      "doi": "",
+      "title": "Alternate irrigation reduces methane emissions in Malaysian rice paddies",
+      "publication_year": 2026,
+      "source_url": "http://psasir.upm.edu.my/id/eprint/127035/1/127035.pdf",
+      "open_access_pdf_url": "http://psasir.upm.edu.my/id/eprint/127035/1/127035.pdf",
+      "openalex_id": "https://openalex.org/W7171913713",
+      "discovered_at": "2026-11-30T19:51:01+00:00",
+      "discovered_by": "OpenAlex API",
+      "screening_score": 12,
+      "screening_flags": [
+        "malaysia_context",
+        "methane_context",
+        "measurement_language",
+        "numeric_value_in_abstract"
+      ],
+      "screening_triage": {
+        "policy_version": "owner-2026-11-01-v1",
+        "reason": "potential_inventory_factor_or_flux",
+        "route": "factor_assessment",
+        "scientifically_verified": false
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "candidate_id": "candidate_adb5131598d6bc75",
+      "doi": "",
+      "title": "Hydrogen Futures for Malaysia: Techno-Economic, Environmental, and Policy Pathways through Sarawak’s Renewable Transition",
+      "publication_year": 2026,
+      "source_url": "https://beam.pmu.edu.my/index.php/beam/article/view/309",
+      "open_access_pdf_url": "https://beam.pmu.edu.my/index.php/beam/article/download/309/191",
+      "openalex_id": "https://openalex.org/W7238665494",
+      "discovered_at": "2026-11-30T19:51:01+00:00",
+      "discovered_by": "OpenAlex API",
+      "screening_score": 10,
+      "screening_flags": [
+        "malaysia_context",
+        "methane_context",
+        "measurement_language",
+        "malaysian_author_affiliation"
+      ],
+      "screening_triage": {
+        "policy_version": "owner-2026-11-01-v1",
+        "reason": "context_policy_economics_models",
+        "route": "wiki_context",
+        "scientifically_verified": false
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "candidate_id": "candidate_8e107b3b717d868b",
+      "doi": "10.20517/aec.2026.25",
+      "title": "Integrated treatment and resource recovery from palm oil mill effluent: technologies, performance, and future prospects",
+      "publication_year": 2026,
+      "source_url": "https://doi.org/10.20517/aec.2026.25",
+      "open_access_pdf_url": "https://f.oaes.cc/xmlpdf/published/article/ca9fca08138629e3daf78417d1adf896/aec1025.pdf",
+      "openalex_id": "https://openalex.org/W7237385816",
+      "discovered_at": "2026-11-30T19:51:01+00:00",
+      "discovered_by": "OpenAlex API",
+      "screening_score": 9,
+      "screening_flags": [
+        "malaysia_context",
+        "methane_context",
+        "malaysian_author_affiliation"
+      ],
+      "screening_triage": {
+        "policy_version": "owner-2026-11-01-v1",
+        "reason": "insufficient_inventory_evidence",
+        "route": "manual_scope_review",
+        "scientifically_verified": false
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "candidate_id": "candidate_7622cbec01783ded",
+      "doi": "",
+      "title": "Greenhouse gas reduction through municipal solid waste management and anaerobic digestion system",
+      "publication_year": 2024,
+      "source_url": "http://psasir.upm.edu.my/id/eprint/127759/1/FBSB%202024%202%20-%20Full%20Text.pdf",
+      "open_access_pdf_url": "http://psasir.upm.edu.my/id/eprint/127759/1/FBSB%202024%202%20-%20Full%20Text.pdf",
+      "openalex_id": "https://openalex.org/W7203508758",
+      "discovered_at": "2026-11-30T19:51:01+00:00",
+      "discovered_by": "OpenAlex API",
+      "screening_score": 9,
+      "screening_flags": [
+        "methane_context",
+        "measurement_language",
+        "numeric_value_in_abstract",
+        "malaysian_author_affiliation"
+      ],
+      "screening_triage": {
+        "policy_version": "owner-2026-11-01-v1",
+        "reason": "insufficient_inventory_evidence",
+        "route": "manual_scope_review",
+        "scientifically_verified": false
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "candidate_id": "candidate_da99576060f7c915",
+      "doi": "10.3389/ffgc.2024.1305491",
+      "title": "Changes in specific microbial groups characterize the impact of land conversion to oil palm plantations on peat",
+      "publication_year": 2024,
+      "source_url": "https://doi.org/10.3389/ffgc.2024.1305491",
+      "open_access_pdf_url": "https://www.frontiersin.org/articles/10.3389/ffgc.2024.1305491/pdf?isPublishedV2=False",
+      "openalex_id": "https://openalex.org/W4399212213",
+      "discovered_at": "2026-11-30T19:51:01+00:00",
+      "discovered_by": "OpenAlex API",
+      "screening_score": 8,
+      "screening_flags": [
+        "methane_context",
+        "measurement_language",
+        "numeric_value_in_abstract",
+        "malaysian_author_affiliation"
+      ],
+      "screening_triage": {
+        "policy_version": "owner-2026-11-01-v1",
+        "reason": "potential_inventory_factor_or_flux",
+        "route": "factor_assessment",
+        "scientifically_verified": false
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "candidate_id": "candidate_b4ec4c0bf07e6b48",
+      "doi": "10.68949/askjv01i01a019",
+      "title": "Alternative Marine Fuels: A Pathway to Carbon-Neutral Shipping",
+      "publication_year": 2026,
+      "source_url": "https://doi.org/10.68949/askjv01i01a019",
+      "open_access_pdf_url": "https://askeduflex.com/api/journal/files/6b853c5a-c4a5-41bf-aa5f-ae16c36d5edc",
+      "openalex_id": "https://openalex.org/W7226004562",
+      "discovered_at": "2026-11-30T19:51:01+00:00",
+      "discovered_by": "OpenAlex API",
+      "screening_score": 7,
+      "screening_flags": [
+        "methane_context",
+        "measurement_language",
+        "malaysian_author_affiliation"
+      ],
+      "screening_triage": {
+        "policy_version": "owner-2026-11-01-v1",
+        "reason": "potential_inventory_factor_or_flux",
+        "route": "factor_assessment",
+        "scientifically_verified": false
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "candidate_id": "candidate_ab6d66ac028844a2",
+      "doi": "10.22146/ajche.29319",
+      "title": "Characterization of Rice Husk Pyrolysis Products for Potential Renewable Energy Applications",
+      "publication_year": 2026,
+      "source_url": "https://doi.org/10.22146/ajche.29319",
+      "open_access_pdf_url": "https://jurnal.ugm.ac.id/v3/AJChE/article/download/29319/7419",
+      "openalex_id": "https://openalex.org/W7204727639",
+      "discovered_at": "2026-11-30T19:51:01+00:00",
+      "discovered_by": "OpenAlex API",
+      "screening_score": 6,
+      "screening_flags": [
+        "methane_context",
+        "measurement_language",
+        "malaysian_author_affiliation"
+      ],
+      "screening_triage": {
+        "policy_version": "owner-2026-11-01-v1",
+        "reason": "insufficient_inventory_evidence",
+        "route": "manual_scope_review",
+        "scientifically_verified": false
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "candidate_id": "candidate_7fbc32ac2abada94",
+      "doi": "10.37934/sej.14.1.1836",
+      "title": "Numerical Analysis of Thermal Intensity and NOx Mitigation in Oxy-Methane Combustion: The Strategic Role of CO2 Dilution for CCS Integration",
+      "publication_year": 2026,
+      "source_url": "https://doi.org/10.37934/sej.14.1.1836",
+      "open_access_pdf_url": "https://semarakilmu.my/index.php/sej/article/download/1055/1365",
+      "openalex_id": "https://openalex.org/W7163218483",
+      "discovered_at": "2026-11-30T19:51:01+00:00",
+      "discovered_by": "OpenAlex API",
+      "screening_score": 6,
+      "screening_flags": [
+        "methane_context",
+        "measurement_language",
+        "malaysian_author_affiliation"
+      ],
+      "screening_triage": {
+        "policy_version": "owner-2026-11-01-v1",
+        "reason": "insufficient_inventory_evidence",
+        "route": "manual_scope_review",
+        "scientifically_verified": false
+      },
+      "verification_status": "unverified"
+    },
+    {
+      "candidate_id": "candidate_61fabdebeb4f9e5f",
+      "doi": "10.1016/j.cej.2024.149826",
+      "title": "Modeling the anaerobic digestion of palm oil mill effluent via physics-informed deep learning",
+      "publication_year": 2024,
+      "source_url": "https://doi.org/10.1016/j.cej.2024.149826",
+      "open_access_pdf_url": "",
+      "openalex_id": "https://openalex.org/W4391994349",
+      "discovered_at": "2026-11-30T19:51:01+00:00",
+      "discovered_by": "OpenAlex API",
+      "screening_score": 6,
+      "screening_flags": [
+        "methane_context",
+        "measurement_language",
+        "malaysian_author_affiliation"
+      ],
+      "screening_triage": {
+        "policy_version": "owner-2026-11-01-v1",
+        "reason": "context_policy_economics_models",
+        "route": "wiki_context",
+        "scientifically_verified": false
+      },
+      "verification_status": "unverified"
+    }
+  ],
+  "proposals": [],
+  "withheld_proposals": [],
+  "proposal_counts": {
+    "extracted_local": 0,
+    "curated_unverified": 0,
+    "withheld_incomplete": 0
+  }
+}
