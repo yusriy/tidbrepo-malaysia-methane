@@ -1,0 +1,143 @@
+{
+  "comparison": "Observed snapshot differences only; no database writes or scientific approval inferred.",
+  "previous_run": "202611-monthly",
+  "current_run": "202612-monthly",
+  "previous_snapshot_sha256": "57670b175002cdb9a113f9ad860b85e15695d5b8468c57214d763412ad4945c4",
+  "current_snapshot_sha256": "e7a7e5a6cd6782474a49d0b480eaef9f5f20022d61116fb6b2d428f124bff8bc",
+  "added_ids": [],
+  "removed_ids": [],
+  "changes": [
+    {
+      "record_id": 116,
+      "changed_fields": {
+        "condition": {
+          "before": "Managed Waste Disposal Site",
+          "after": "Managed anaerobic waste disposal site (methane correction factor)"
+        },
+        "unit": {
+          "before": "kg CH₄ kg⁻¹ total MSW",
+          "after": "dimensionless"
+        }
+      }
+    },
+    {
+      "record_id": 117,
+      "changed_fields": {
+        "condition": {
+          "before": "Unmanaged Waste Disposal Site",
+          "after": "Unmanaged deep/high-water-table waste disposal site (methane correction factor)"
+        },
+        "unit": {
+          "before": "kg CH₄ kg⁻¹ total MSW",
+          "after": "dimensionless"
+        }
+      }
+    },
+    {
+      "record_id": 118,
+      "changed_fields": {
+        "condition": {
+          "before": "Waste treated per kg",
+          "after": "Composting (wet weight basis)"
+        },
+        "unit": {
+          "before": "kg CH₄ kg⁻¹ treated waste",
+          "after": "g CH₄ kg⁻¹ wet waste treated"
+        }
+      }
+    },
+    {
+      "record_id": 119,
+      "changed_fields": {
+        "condition": {
+          "before": "Hazardous Waste",
+          "after": "Hazardous Waste (incineration) - BTR1 marks CH4 not estimated. Zero is not a verified IPCC default. Do not use as a factor."
+        }
+      }
+    },
+    {
+      "record_id": 120,
+      "changed_fields": {
+        "condition": {
+          "before": "Clinical Waste",
+          "after": "Clinical Waste (incineration) - BTR1 marks CH4 not estimated. Zero is not a verified IPCC default. Do not use as a factor."
+        }
+      }
+    },
+    {
+      "record_id": 121,
+      "changed_fields": {
+        "min": {
+          "before": "0.01",
+          "after": "0.0065"
+        },
+        "unit": {
+          "before": "kg CH₄ kg⁻¹ total open-burnt waste",
+          "after": "kg CH₄ kg⁻¹ wet MSW open-burned"
+        }
+      }
+    },
+    {
+      "record_id": 126,
+      "changed_fields": {
+        "unit": {
+          "before": "kg CH₄ kg⁻¹ BOD",
+          "after": "kg CH₄ kg⁻¹ COD"
+        }
+      }
+    },
+    {
+      "record_id": 127,
+      "changed_fields": {
+        "unit": {
+          "before": "kg CH₄ kg⁻¹ BOD",
+          "after": "kg CH₄ kg⁻¹ COD"
+        }
+      }
+    },
+    {
+      "record_id": 128,
+      "changed_fields": {
+        "min": {
+          "before": "0.036",
+          "after": "0.2"
+        },
+        "unit": {
+          "before": "kg CH₄ kg⁻¹ BOD",
+          "after": "kg CH₄ kg⁻¹ COD"
+        }
+      }
+    },
+    {
+      "record_id": 129,
+      "changed_fields": {
+        "unit": {
+          "before": "kg CH₄ kg⁻¹ BOD",
+          "after": "kg CH₄ kg⁻¹ COD"
+        }
+      }
+    },
+    {
+      "record_id": 130,
+      "changed_fields": {
+        "unit": {
+          "before": "kg CH₄ kg⁻¹ BOD",
+          "after": "kg CH₄ kg⁻¹ COD"
+        }
+      }
+    },
+    {
+      "record_id": 131,
+      "changed_fields": {
+        "min": {
+          "before": "0.125",
+          "after": "0.0125"
+        },
+        "unit": {
+          "before": "kg CH₄ kg⁻¹ BOD",
+          "after": "kg CH₄ kg⁻¹ COD"
+        }
+      }
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 ---
-checked_date: "2026-11-02"
+checked_date: "2026-12-02"
 managed_by: "wiki_maintenance"
 ---
 
 # Wiki lint report
 
-Checked: 2026-11-02 (WITA). Reproduce with `wiki_maintenance.py`; use `--check` to detect drift.
+Checked: 2026-12-02 (WITA). Reproduce with `wiki_maintenance.py`; use `--check` to detect drift.
 
 - Markdown pages: 117
 - Paper/source pages: 53
