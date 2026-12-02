@@ -745,3 +745,7 @@ The owner clarified that old original-corpus papers should not be presented as t
 ## 2026-11-02 | Full-text synthesis and wiki consistency follow-up
 
 The eight database-reference syntheses were merged in PR #14. The subsequent owner-authorized cleanup adds an authoritative current-status summary, fills five publication years with source provenance, documents two unestablished DOI checks, connects the 27 non-original paper pages to appropriate navigation, and collects source limitations without reopening closed decisions. The Brakmas oil-palm relationship is retained as background rather than POME factor evidence. [Cleanup scope and maintenance commands](findings/wiki-consistency-cleanup-2026-11-02.md). Historical reviews, scientific verification flags and accepted database units/values are preserved; no TIDBRepo write or timer change.
+
+## 2026-12-02 | December monthly factor plausibility report prepared
+
+Prepared the immutable `202612-monthly` report from live public GET pagination: 183 records, 44 category/unit groups, zero numerical consistency prompts or peer signals, twelve contextual contrasts, and 223 stored statistics lacking usable peers. Inspected all nine plots and documented twelve observed record changes since November, including correction-factor and not-estimated semantics, without making database changes or reopening Q01/Q02. [Report and interpretation notes](methods/monthly-factor-plausibility-audit.md#december-2026-scheduled-report). Raw snapshots and mail receipts remain local; no discovery or schedule change.
